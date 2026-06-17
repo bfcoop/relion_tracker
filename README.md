@@ -81,10 +81,6 @@ Optional Arguments:
 <img width="252" height="329" alt="Screenshot 2026-06-01 at 18 18 44" src="https://github.com/user-attachments/assets/57d58f91-98cd-4ef3-a3e6-199a26f3abdb" />
 
 
-
-   
-
-
 2. Plot a single variable across a subset of iterations:
 
 `relion_tracker.py Class2D/jobXXX --iters 3 25 --var _rlnChangesOptimalClasses`
@@ -92,9 +88,6 @@ Optional Arguments:
 
 <img width="252" height="329" alt="Screenshot 2026-06-01 at 18 24 05" src="https://github.com/user-attachments/assets/31d959b5-ae1f-4729-9156-578e2396b300" />
 
- 
-
- 
 
 3. Plot multiple variables:
 
@@ -103,21 +96,20 @@ Optional Arguments:
 <img width="258" height="616" alt="Screenshot 2026-06-01 at 18 05 59" src="https://github.com/user-attachments/assets/d71c120d-b789-4337-9547-e619fee6e5c8" />
 
 
- 
-
-
- 
 4. Overlay Variables
 
 `relion_tracker.py Class2D/jobXXX --var _rlnChangesOptimalClasses _rlnChangesOptimalOffsets _rlnChangesOptimalOrientations --iters 1 25 --overlay`
     
 <img width="583" height="320" alt="Screenshot 2026-06-01 at 18 15 08" src="https://github.com/user-attachments/assets/8daa6a15-f0ad-4b95-bac7-d28ed8e3113b" />
 
-    
-
- 
 
 --------------------------------------------------------------------------
 **Licensing** 
 
 Distributed under the MIT License. Please see LICENSE for details. 
+
+--------------------------------------------------------------------------
+**Citation** 
+
+If you use relion_tracker in your work, please cite:
+Cooper, B. F. (2026). bfcoop/relion_tracker: relion_tracker v0.1.0 (v0.1.0). Zenodo. https://doi.org/10.5281/zenodo.20735635
